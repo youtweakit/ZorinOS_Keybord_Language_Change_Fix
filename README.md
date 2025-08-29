@@ -11,3 +11,8 @@ Simple bash script that fixes keyboard layout change from WIN+SPACE to classic A
 3. Готово! Раскладка теперь меняется по ALT+SHIFT
 # ATTENTION! ВНИМАНИЕ! Default ZorinOS related keyboard shortcuts may NOT work after running this script!
 # После выполнения этого скрипта стандартные сочетания клавиш ZorinOS могут перестать работать!
+
+# Documentation
+- [API Reference](docs/API.md)
+- [Usage Guide](docs/USAGE.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
